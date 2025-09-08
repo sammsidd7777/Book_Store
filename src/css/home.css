@@ -1,0 +1,48 @@
+/* Container grid for books */
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Book card wrapper inside Cartslid */
+.cart-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+}
+
+.cart-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.cart-card h3 {
+  font-size: 1.1rem;
+  margin: 5px 0;
+  text-align: center;
+  color: #333;
+}
+
+.cart-card p {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 2px 0;
+  text-align: center;
+}
+
+/* Hover effect */
+.cart-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
